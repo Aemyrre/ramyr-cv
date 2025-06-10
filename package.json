@@ -1,0 +1,23 @@
+{
+  "name": "cv-project",
+  "version": "1.0.0",
+  "description": "This is a personal CV website designed and developed by **Ramyr Garceniego**, showcasing my skills, professional journey, projects, testimonials and contact information. The site is fully responsive and includes smooth animations to enhance user experience.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Aemyrre/ramyr-cv.git"
+  },
+  "keywords": [],
+  "author": "Ramyr Garceniego",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Aemyrre/ramyr-cv/issues"
+  },
+  "homepage": "https://github.com/Aemyrre/ramyr-cv#readme",
+  "dependencies": {
+    "bootstrap": "^5.3.6"
+  }
+}
