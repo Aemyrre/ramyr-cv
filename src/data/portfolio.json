@@ -1,0 +1,51 @@
+{
+  "hero": {
+    "introduction": "Hello, I'm Ramyr",
+    "title": "Software Developer",
+    "portrait": {
+      "src": "img/Ramyr.webp",
+      "alt": "CV avatar image"
+    }
+  },
+  "about": {
+    "heading": "Meet Ramyr",
+    "title": "A glimpse into my path",
+    "content": [
+      "I'm a web developer with a unique background as a mechanical engineer, blending over nine years of experience in design, project management, and problem-solving with a newfound passion for building web solutions.",
+      "My journey into web development is rooted in a childhood dream of learning programming, fueled by curiosity, creativity, and dedication. I specialize in crafting scalable, responsive, and user-friendly applications, aiming to create impactful digital experiences."
+    ],
+    "portrait": {
+      "src": "img/about-me-img.svg",
+      "alt": "Undraw illustration of a person waving hello"
+    }
+  },
+  "externalLinks": {
+    "linkedIn": {
+      "title": "Ramyr's LinkedIn page",
+      "ariaLabel": "Ramyr's LinkedIn profile link",
+      "image": {
+        "src": "img/cta/linkedin-logo.svg",
+        "alt": "LinkedIn logo leading to Ramyr's LinkedIn page"
+      },
+      "link": "https://www.linkedin.com/in/ramyrgarceniego/"
+    },
+    "github": {
+      "title": "Ramyr's GitHub page",
+      "ariaLabel": "Ramyr's GitHub page link",
+      "image": {
+        "src": "img/cta/github-logo.svg",
+        "alt": "GitHub logo leading to Ramyr's GitHub page"
+      },
+      "link": "https://github.com/Aemyrre?tab=repositories"
+    },
+    "email": {
+      "title": "Drop me a message",
+      "ariaLabel": "Ramyr's email link",
+      "image": {
+        "src": "img/cta/mail-logo.svg",
+        "alt": "Email logo with Ramyr's email address"
+      },
+      "link": "mailto:myrreg@proton.me"
+    }
+  }
+}
